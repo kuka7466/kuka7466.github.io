@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!--
+  Ampere Glow — developer site root.
+  -------------------------------------------------------------------------
+  This page exists so the bare domain (https://kuka7466.github.io/) resolves
+  to something real instead of GitHub's 404, since this domain is the one
+  named as the developer website on the app's Google Play listing.
+
+  It is also where AdMob's crawler looks for app-ads.txt:
+      https://kuka7466.github.io/app-ads.txt
+
+  Self-contained on purpose: no external stylesheet, no font CDN, no script,
+  no images. Nothing here makes a third-party request.
+  -------------------------------------------------------------------------
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ampere Glow — Android app</title>
+<meta name="description" content="Ampere Glow is an Android app for live charging telemetry and a glowing edge display. Privacy policy and app-ads.txt live here.">
+<style>
+  :root {
+    --bg: #08090c; --panel: #111318; --text: #e8eaf0; --muted: #9aa0ad;
+    --accent: #00f3ff; --line: #22262e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    display: flex; align-items: center;
+  }
+  main { width: 100%; max-width: 640px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: 2.1rem; line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.02em; }
+  h1 .glow { color: var(--accent); }
+  .tagline { color: var(--muted); font-size: 1.05rem; margin: 0 0 26px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px 22px; margin: 0 0 22px;
+  }
+  .card p { margin: 0 0 12px; }
+  .card p:last-child { margin-bottom: 0; }
+  ul.links { list-style: none; margin: 0; padding: 0; }
+  ul.links li { border-top: 1px solid var(--line); }
+  ul.links li:first-child { border-top: 0; }
+  ul.links a {
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    padding: 15px 2px; color: var(--text); text-decoration: none;
+  }
+  ul.links a:hover .label, ul.links a:focus-visible .label { color: var(--accent); }
+  ul.links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  .label { font-weight: 600; }
+  .hint { color: var(--muted); font-size: .92rem; }
+  .arrow { color: var(--accent); flex: none; }
+  p.about { color: var(--muted); margin: 0 0 26px; }
+  code {
+    background: #1a1e26; padding: 2px 6px; border-radius: 5px;
+    font-size: .9em; word-break: break-all;
+  }
+  footer {
+    margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: .86rem;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Ampere <span class="glow">Glow</span></h1>
+  <p class="tagline">Live charging telemetry and a glowing edge display for Android.</p>
+
+  <p class="about">
+    Ampere Glow shows your device's real-time charging data — battery level, voltage,
+    current and power — and draws an animated glow along the screen edges while your
+    phone is charging. Charging data is read on the device and never leaves it.
+  </p>
+
+  <div class="card">
+    <ul class="links">
+      <li>
+        <a href="/privacy-policy.html">
+          <span>
+            <span class="label">Privacy Policy</span><br>
+            <span class="hint">What stays on your device, and what the ads SDK processes</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="mailto:kuka7466@gmail.com">
+          <span>
+            <span class="label">Contact</span><br>
+            <span class="hint">kuka7466@gmail.com</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <footer>
+    Ampere Glow · <code>com.kashu.ampereglow</code><br>
+    This site hosts the app's privacy policy and its
+    <a href="/app-ads.txt">app-ads.txt</a>, as required for Google Play and AdMob
+    verification of the developer website.
+  </footer>
+
+</main>
+</body>
+</html>
