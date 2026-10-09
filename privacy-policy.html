@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<!--
+  Ampere Glow — Privacy Policy
+  -------------------------------------------------------------------------
+  BEFORE PUBLISHING:
+    1. Contact address is set to kuka7466@gmail.com. Change it in section 10
+       if you want a different address published — Play requires a reachable
+       contact, and it must be one you actually monitor.
+    2. Check the effective date below.
+    3. Verify the claims against the shipped build — they were written from
+       the merged release manifest of 9 Oct 2026 and the app's own code.
+       If the app ever gains analytics, crash reporting, a login, or a second
+       ad network, this page AND the Data Safety form must be updated in the
+       same sitting, or the two will contradict each other.
+  -------------------------------------------------------------------------
+  Self-contained on purpose: no external stylesheet, no font CDN, no script.
+  A privacy policy that phones Google Fonts to render itself is a bad look,
+  and a crawlable static page is what the Play crawler wants.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ampere Glow — Privacy Policy</title>
+<meta name="description" content="Privacy policy for Ampere Glow: what stays on your device, what the ads SDK processes, and the choices you have.">
+<style>
+  :root {
+    --bg: #08090c; --panel: #111318; --text: #e8eaf0; --muted: #9aa0ad;
+    --accent: #00f3ff; --line: #22262e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  h2 {
+    font-size: 1.15rem; margin: 38px 0 10px; padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  .lede { color: var(--muted); margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .875rem; margin: 0 0 28px; }
+  .summary {
+    background: var(--panel); border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px; padding: 18px 20px; margin: 0 0 8px;
+  }
+  .summary p { margin: 0; }
+  ul { padding-left: 22px; }
+  li { margin: 7px 0; }
+  a { color: var(--accent); }
+  code {
+    background: #1a1e26; padding: 2px 6px; border-radius: 5px;
+    font-size: .9em; word-break: break-all;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: .94rem; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .no { color: #ff7a7a; font-weight: 600; }
+  footer { margin-top: 46px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Ampere Glow — Privacy Policy</h1>
+  <p class="lede">This policy explains what the Ampere Glow Android app does with your information.</p>
+  <p class="meta">
+    App: <strong>Ampere Glow</strong> (<code>com.kashu.ampereglow</code>) &nbsp;·&nbsp;
+    Developer: Kashif Khan &nbsp;·&nbsp;
+    Effective date: 10 October 2026
+  </p>
+
+  <div class="summary">
+    <p>
+      <strong>In one sentence:</strong> your charging and battery data never leaves
+      your phone — the app's own features are entirely offline — and the only data
+      that leaves the device is what Google's advertising SDK processes in order to
+      show the ads that fund the app.
+    </p>
+  </div>
+
+  <h2>1. Information the app itself handles</h2>
+  <p>
+    Ampere Glow is a battery and charging telemetry app. Everything it reads is read
+    locally, from your device's own hardware, and stays on your device:
+  </p>
+  <ul>
+    <li>
+      <strong>Battery and charging measurements</strong> — battery level, voltage,
+      current, power and temperature, read through Android's
+      <code>BatteryManager</code> while the app is running. These values are displayed
+      to you and are <strong>never transmitted, uploaded or shared</strong>. There is no
+      server that receives them, because there is no server at all.
+    </li>
+    <li>
+      <strong>Your settings</strong> — your theme choice, display preferences, charge
+      and discharge limits, and whether the app is unlocked to its Pro themes. These
+      are stored in the app's private storage on your device.
+    </li>
+    <li>
+      <strong>Custom theme media</strong> — if you build a custom theme, any image,
+      GIF or video you pick is copied into the app's private storage so the theme keeps
+      working. It is not uploaded anywhere.
+    </li>
+  </ul>
+  <p>
+    The developer of Ampere Glow has <strong>no ability to see any of this</strong>. It
+    is not collected, not stored off-device and not shared.
+  </p>
+
+  <h2>2. Information that leaves your device</h2>
+  <p>
+    The app is free and supported by advertising, served through
+    <strong>Google AdMob</strong> (Google Mobile Ads SDK). That SDK is the only part of
+    the app that sends data off your device, and it does so in order to select, deliver
+    and measure ads and to detect ad fraud. It may process:
+  </p>
+  <table>
+    <tr><th>Data</th><th>Why</th></tr>
+    <tr>
+      <td>Advertising ID (a resettable device identifier) and related ad-service identifiers</td>
+      <td>To select and measure ads, and to prevent fraud and invalid traffic</td>
+    </tr>
+    <tr>
+      <td>Approximate location (derived from your IP address — not GPS)</td>
+      <td>Ad relevance and compliance with regional ad rules. The app never requests
+          or reads location permission or GPS</td>
+    </tr>
+    <tr>
+      <td>Ad interaction and diagnostic data (impressions, clicks, errors, device type,
+          app version, coarse technical attributes)</td>
+      <td>Serving ads correctly, reporting, and diagnosing failures</td>
+    </tr>
+  </table>
+  <p>
+    This processing is carried out by Google as the advertising provider, under
+    <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy
+    Policy</a> and
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How
+    Google uses information from sites or apps that use our services</a>. The developer
+    receives only aggregate, non-identifying ad performance reports from AdMob.
+  </p>
+  <p>
+    The app declares these advertising-related permissions in its manifest:
+    <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>,
+    <code>ACCESS_ADSERVICES_TOPICS</code> and the AdMob <code>AD_ID</code> permission.
+  </p>
+
+  <h2>3. What the app does not do</h2>
+  <ul>
+    <li><span class="no">No</span> accounts, sign-in, email address, name or phone number.</li>
+    <li><span class="no">No</span> analytics or crash-reporting SDK of any kind.</li>
+    <li><span class="no">No</span> access to your location, contacts, calendar, SMS, call
+        logs, microphone, camera or files outside the ones you explicitly pick for a custom theme.</li>
+    <li><span class="no">No</span> photo-library-wide access — a picked image is accessed
+        one file at a time, only when you pick it.</li>
+    <li><span class="no">No</span> web-font downloads: every font the app uses is bundled
+        inside the app, so it never contacts a font service. (This matters because font
+        CDNs are a common, easily-overlooked leak of your IP address and device details.)</li>
+    <li><span class="no">No</span> sale of your personal information, and no sharing of it
+        with anyone other than the advertising provider described above.</li>
+    <li><span class="no">No</span> cloud backup of app data — the app disables Android
+        backup, so your settings, themes and their media are not copied to Google Drive.</li>
+  </ul>
+
+  <h2>4. Permissions and what they are for</h2>
+  <table>
+    <tr><th>Permission</th><th>Why the app asks</th></tr>
+    <tr><td>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>)</td>
+        <td>To draw the glow animation on the lock screen while charging. This is the
+            app's core visual feature; it never draws over other apps' content, ads or
+            system dialogs.</td></tr>
+    <tr><td>Foreground service</td>
+        <td>To keep the charging-status display and the charge/discharge limit alerts
+            alive while the app is in the background or the screen is off. It shows a
+            permanent notification ("Ampere Glow is active") whenever it runs, so you can
+            always see that it is on, and you can turn the feature off at any time.</td></tr>
+    <tr><td>Notifications</td>
+        <td>To show that persistent foreground-service notification and limit alerts.</td></tr>
+    <tr><td>Keep awake (<code>WAKE_LOCK</code>)</td>
+        <td>To keep the screen on while you are viewing the charging display.</td></tr>
+    <tr><td>Run at startup</td>
+        <td>To restore the charging display after a restart, if you have left that option
+            enabled. You can turn it off in the app's settings.</td></tr>
+    <tr><td>Internet / network state</td>
+        <td>Used only to request advertisements. The app's own features work fully offline.</td></tr>
+  </table>
+
+  <h2>5. Consent for advertising (EEA, UK and Switzerland)</h2>
+  <p>
+    If you are in a region where consent is required, the app asks for your choices
+    through Google's User Messaging Platform <em>before</em> any ad is requested, and it
+    requests no ads at all if consent is refused. You can decline personalised
+    advertising and still use the app. Outside those regions, ads are controlled by your
+    device settings instead.
+  </p>
+
+  <h2>6. Your choices and controls</h2>
+  <ul>
+    <li>
+      <strong>Reset or delete your Advertising ID</strong> — Android Settings →
+      Google → Ads (path varies by device), or Settings → Privacy → Ads. Deleting it
+      stops apps from using it for personalisation.
+    </li>
+    <li>
+      <strong>Opt out of ad personalisation</strong> — same screen; you will still see
+      non-personalised ads.
+    </li>
+    <li>
+      <strong>Turn off the glow / background feature</strong> — in the app's settings, which
+      stops the foreground service and removes its notification.
+    </li>
+    <li>
+      <strong>Delete everything the app has stored</strong> — uninstalling Ampere Glow
+      removes its settings, themes and stored media from your device. Because the
+      developer holds no copy, uninstalling is complete deletion as far as this app is
+      concerned.
+    </li>
+  </ul>
+
+  <h2>7. Data retention</h2>
+  <p>
+    The developer of Ampere Glow stores no personal data, so there is nothing for the
+    developer to retain or delete. Data processed by the advertising SDK is retained by
+    Google according to Google's own retention policies, linked in section 2.
+  </p>
+
+  <h2>8. Children</h2>
+  <p>
+    Ampere Glow is not directed at children. It is intended for users aged 13 and over,
+    it is not enrolled in Google Play's Designed for Families programme, and it does not
+    knowingly collect information from children. If you believe a child has used the app,
+    the steps in section 6 remove everything it stores on the device.
+  </p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>
+    If this policy changes, the effective date above will be updated and the revised
+    policy will be published at this address. Material changes will also be reflected in
+    the app's Google Play listing.
+  </p>
+
+  <h2>10. Contact</h2>
+  <p>
+    Questions about this policy or the app's data practices:
+    <a href="mailto:kuka7466@gmail.com">kuka7466@gmail.com</a>.
+  </p>
+
+  <footer>
+    Ampere Glow · <code>com.kashu.ampereglow</code> · This page is the privacy policy
+    referenced by the Ampere Glow Google Play listing and by the app's own
+    Settings → Privacy Policy screen.
+  </footer>
+
+</main>
+</body>
+</html>
